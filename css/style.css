@@ -145,6 +145,7 @@ h1, h2, h3, h4 {
   color: var(--ink);
   font-size: 1.6rem;
   cursor: pointer;
+  z-index: 1001;
 }
 
 /* ===== Buttons ===== */
@@ -941,19 +942,30 @@ section { padding: 90px 0; position: relative; }
 }
 
 @media (max-width: 720px) {
+  :root { --header-h: 64px; }
+  .site-header { height: 64px; }
+  .site-header.scrolled { height: 64px; }
+  .brand-name { font-size: 1.05rem; }
+  .brand-tag { font-size: 0.62rem; }
+  .brand img { height: 38px; width: 38px; }
   .nav-links {
     position: fixed;
-    top: var(--header-h);
+    top: 64px;
     left: 0; right: 0;
     background: rgba(14,13,11,0.98);
     flex-direction: column;
-    padding: 16px;
+    padding: 12px 16px 20px;
     border-bottom: 1px solid var(--line);
     transform: translateY(-120%);
     transition: transform .3s ease;
+    max-height: calc(100vh - 64px);
+    overflow-y: auto;
+    gap: 4px;
   }
   .nav-links.open { transform: translateY(0); }
-  .nav-toggle { display: block; }
+  .nav-links li { width: 100%; }
+  .nav-links a { display: block; width: 100%; text-align: center; padding: 12px; }
+  .nav-toggle { display: block; font-size: 1.8rem; padding: 8px; }
   .carousel-3d { height: 380px; }
   .carousel-card { width: 220px; height: 300px; margin: -150px 0 0 -110px; }
   .carousel-card img { height: 170px; }
