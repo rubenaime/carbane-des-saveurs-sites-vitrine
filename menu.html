@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu — La Cabane des Saveurs</title>
+<meta name="description" content="Le menu de La Cabane des Saveurs : plats africains et internationaux, desserts et boissons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="images/logo.jpg">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand">
+      <img src="images/logo.jpg" alt="Logo La Cabane des Saveurs">
+      <div class="brand-text">
+        <span class="brand-name">La Cabane des Saveurs</span>
+        <span class="brand-tag">Bar Restaurant · Hévié</span>
+      </div>
+    </a>
+    <button class="nav-toggle" aria-label="Menu">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="evenements.html">Événements</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="contact.html" class="nav-cta">Réserver</a></li>
+    </ul>
+  </div>
+</header>
+
+<section style="padding-top:calc(var(--header-h)+40px);text-align:center">
+  <div class="container">
+    <span class="eyebrow">Notre carte</span>
+    <h1 style="font-size:clamp(2.2rem,5vw,3.6rem);margin:10px 0 14px">Le Menu</h1>
+    <p style="color:var(--muted);max-width:560px;margin:0 auto">Des plats préparés avec passion. Cliquez sur un plat pour en découvrir les détails.</p>
+  </div>
+</section>
+
+<section class="menu-section" style="padding-top:20px">
+  <div class="container">
+    <div class="carousel-3d reveal">
+      <div class="carousel-track"></div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-prev" aria-label="Précédent">‹</button>
+      <button class="carousel-next" aria-label="Suivant">›</button>
+    </div>
+    <p class="menu-hint">Cliquez sur le plat central pour voir les détails · Passez la souris pour mettre en pause</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">En détail</span>
+      <h2>Toute notre carte</h2>
+    </div>
+    <div id="menuGrid" class="events-grid reveal"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <img src="images/logo.jpg" alt="Logo" style="height:40px;width:40px">
+          <div class="brand-text"><span class="brand-name">La Cabane des Saveurs</span><span class="brand-tag">Bar Restaurant</span></div>
+        </a>
+        <p>La bonne cuisine, la bonne ambiance, la bonne compagnie.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navigation</h5>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="evenements.html">Événements</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Suivez-nous</h5>
+        <ul>
+          <li><a href="https://www.tiktok.com/@cabanedessaveurs?_r=1&_t=ZS-9BlQigisvUT" target="_blank">TikTok</a></li>
+          <li><a href="https://www.instagram.com/cabanedessaveursbj?lqvp=a2U4d3ZzZGhwdmt4" target="_blank">Instagram</a></li>
+          <li><a href="https://wa.me/2200193501864?text=Bonjour%2C%20je%20souhaite%20commander..." target="_blank">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 La Cabane des Saveurs.</span>
+      <span>Fait avec ❤ à Hévié</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="dishModal">
+  <div class="modal-backdrop"></div>
+  <div class="modal-card">
+    <button class="modal-close" aria-label="Fermer">×</button>
+    <img id="modalImg" src="" alt="">
+    <div class="modal-body">
+      <span class="tag" id="modalTag"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalShort" style="font-style:italic"></p>
+      <p id="modalDesc"></p>
+      <ul id="modalIngredients"></ul>
+      <p style="margin-top:14px;font-size:0.8rem;color:var(--muted)">Allergènes : <span id="modalAllergens"></span></p>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  var grid = document.getElementById('menuGrid');
+  if(!grid) return;
+  // DISHES is in main.js scope; re-fetch via a global. We'll expose window.DISHES.
+});
+</script>
+</body>
+</html>

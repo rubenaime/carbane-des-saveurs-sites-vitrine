@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Cabane des Saveurs — Bar Restaurant à Hévié</title>
+<meta name="description" content="La Cabane des Saveurs, bar restaurant à Hévié. Cuisine africaine et internationale, ambiance nocturne chaleureuse, événements et soirées.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="images/logo.jpg">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand">
+      <img src="images/logo.jpg" alt="Logo La Cabane des Saveurs">
+      <div class="brand-text">
+        <span class="brand-name">La Cabane des Saveurs</span>
+        <span class="brand-tag">Bar Restaurant · Hévié</span>
+      </div>
+    </a>
+    <button class="nav-toggle" aria-label="Menu">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="evenements.html">Événements</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="contact.html" class="nav-cta">Réserver</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" style="background-image:url('images/plan-nuit-1.jpg')"></div>
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <span class="hero-eyebrow">✦ Bienvenue chez nous</span>
+    <h1>La <span class="accent">Cabane</span> des Saveurs</h1>
+    <p>Un lieu où la gastronomie rencontre l'ambiance. Cuisine africaine et internationale, lumières dorées et soirées inoubliables à Hévié.</p>
+    <div class="hero-actions">
+      <a href="menu.html" class="btn btn-primary">Découvrir le menu →</a>
+      <a href="contact.html" class="btn btn-ghost">Nous trouver</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="num">7+</div><div class="lbl">Plats signature</div></div>
+      <div class="stat"><div class="num">6</div><div class="lbl">Soirées événements</div></div>
+      <div class="stat"><div class="num">★ 4.8</div><div class="lbl">Avis clients</div></div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="mouse"></div>
+    <span>Défiler</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section>
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img reveal">
+        <img src="images/entree.jpg" alt="Entrée du restaurant">
+      </div>
+      <div class="about-text reveal">
+        <span class="eyebrow">Notre histoire</span>
+        <h3>Une cabane, des saveurs, une ambiance</h3>
+        <p>La Cabane des Saveurs est née d'une passion simple : partager la bonne cuisine dans un cadre chaleureux. Ici, chaque plat raconte une histoire, chaque soirée devient un souvenir.</p>
+        <p>Installés à Hévié, nous accueillons nos clients dans une atmosphère conviviale, éclairée de lumières dorées, propice aux dîners entre amis, aux retrouvailles en famille et aux célébrations.</p>
+        <div class="about-features">
+          <div class="feature"><img src="images/cuisine-charbon.jpg" alt="Cuisine au charbon" style="width:34px;height:34px;object-fit:cover;border-radius:8px"><span>Cuisine au charbon</span></div>
+          <div class="feature"><img src="images/ambiance-nocturne.jpg" alt="Ambiance nocturne" style="width:34px;height:34px;object-fit:cover;border-radius:8px"><span>Ambiance nocturne</span></div>
+          <div class="feature"><img src="images/evenements-prives.jpg" alt="Événements privés" style="width:34px;height:34px;object-fit:cover;border-radius:8px"><span>Événements privés</span></div>
+          <div class="feature"><img src="images/bar-cocktail.jpg" alt="Bar & cocktails" style="width:34px;height:34px;object-fit:cover;border-radius:8px"><span>Bar & cocktails</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU PREVIEW -->
+<section class="menu-section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Notre carte</span>
+      <h2>Les plats qui font tourner les têtes</h2>
+      <p>Faites tourner le carrousel, cliquez sur un plat pour découvrir ses détails.</p>
+    </div>
+    <div class="carousel-3d reveal">
+      <div class="carousel-track">
+        <!-- cards injected? we keep static for SEO -->
+      </div>
+    </div>
+    <!-- We'll render cards via JS for consistency -->
+    <div class="carousel-nav">
+      <button class="carousel-prev" aria-label="Précédent">‹</button>
+      <button class="carousel-next" aria-label="Suivant">›</button>
+    </div>
+    <p class="menu-hint">Cliquez sur le plat central pour voir les détails · Passez la souris pour mettre en pause</p>
+    <div class="center mt-2">
+      <a href="menu.html" class="btn btn-ghost">Voir le menu complet →</a>
+    </div>
+  </div>
+</section>
+
+<!-- AMBIANCE -->
+<section class="ambiance">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">L'ambiance</span>
+      <h2>Quand la nuit s'illumine</h2>
+      <p>Des lumières dorées, une terrasse vivante, une atmosphère unique.</p>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="g-item"><img src="images/plan-nuit-2.jpg" alt="Ambiance nocturne"><div class="overlay"><span>Soirée dorée</span></div></div>
+      <div class="g-item"><img src="images/plan-nuit-3.jpg" alt="Terrasse"><div class="overlay"><span>Terrasse</span></div></div>
+      <div class="g-item"><img src="images/plan-nuit-1.jpg" alt="Salle"><div class="overlay"><span>Salle principale</span></div></div>
+      <div class="g-item"><img src="images/entree.jpg" alt="Entrée"><div class="overlay"><span>Entrée</span></div></div>
+      <div class="g-item"><img src="images/logo.jpg" alt="Logo" style="object-fit:contain;background:#1a1814;padding:20px"><div class="overlay"><span>Notre identité</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS TEASER -->
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Événements</span>
+      <h2>Nos soirées mémorables</h2>
+      <p>Retrouvez en images les moments forts de la Cabane des Saveurs.</p>
+    </div>
+    <div class="events-grid reveal">
+      <div class="event-card"><img src="images/evenement1.jpg" alt="Événement 1"><div class="ec-overlay"><h4>Soirée Launch</h4><p>Moments forts</p></div></div>
+      <div class="event-card"><img src="images/evenement3.jpg" alt="Événement 3"><div class="ec-overlay"><h4>Soirée VIP</h4><p>Ambiance festive</p></div></div>
+      <div class="event-card"><img src="images/evenement4.jpg" alt="Événement 4"><div class="ec-overlay"><h4>Nuit des Saveurs</h4><p>Gastronomie & musique</p></div></div>
+    </div>
+    <div class="center mt-2">
+      <a href="evenements.html" class="btn btn-primary">Voir tous les événements →</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT TEASER -->
+<section style="background:linear-gradient(180deg,var(--bg),var(--bg-2))">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Venez nous rendre visite</h2>
+      <p>Hévié · Ouvert tous les jours</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="contact-card">
+          <img src="images/icons/icon-pin.svg" alt="" class="ci-icon" style="width:44px;height:44px;padding:8px">
+          <div><h4>Adresse</h4><p>Hévié, Bénin — Bar Restaurant La Cabane des Saveurs</p></div>
+        </div>
+        <div class="contact-card">
+          <img src="images/icons/icon-clock.svg" alt="" class="ci-icon" style="width:44px;height:44px;padding:8px">
+          <div><h4>Horaires</h4><p>Lun–Dim : 11h00 – 23h00</p></div>
+        </div>
+        <div class="contact-card">
+          <img src="images/icons/icon-phone.svg" alt="" class="ci-icon" style="width:44px;height:44px;padding:8px">
+          <div><h4>Suivez-nous</h4>
+            <div class="socials">
+              <a class="social-btn tiktok" href="https://www.tiktok.com/@cabanedessaveurs?_r=1&_t=ZS-9BlQigisvUT" target="_blank" rel="noopener" aria-label="TikTok">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.04-.1z"/></svg>
+              </a>
+              <a class="social-btn instagram" href="https://www.instagram.com/cabanedessaveursbj?lqvp=a2U4d3ZzZGhwdmt4" target="_blank" rel="noopener" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none"><defs><linearGradient id="ig" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#feda75"/><stop offset=".3" stop-color="#fa7e1e"/><stop offset=".6" stop-color="#d62976"/><stop offset="1" stop-color="#962fbf"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#ig)"/><circle cx="12" cy="12" r="4.2" stroke="#fff" stroke-width="1.8" fill="none"/><circle cx="17.5" cy="6.5" r="1.1" fill="#fff"/></svg>
+              </a>
+              <a class="social-btn whatsapp" href="https://wa.me/2200193501864?text=Bonjour%2C%20je%20souhaite%20commander..." target="_blank" rel="noopener" aria-label="WhatsApp" style="background:#25D366">
+                <img src="images/icons/icon-whatsapp.svg" alt="WhatsApp" style="width:26px;height:26px">
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="map-wrap reveal">
+        <iframe src="https://www.google.com/maps?q=Bar+Restaurant+La+Cabane+des+Saveurs+H%C3%AAvi%C3%A9&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localisation"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <img src="images/logo.jpg" alt="Logo" style="height:40px;width:40px">
+          <div class="brand-text"><span class="brand-name">La Cabane des Saveurs</span><span class="brand-tag">Bar Restaurant</span></div>
+        </a>
+        <p>La bonne cuisine, la bonne ambiance, la bonne compagnie. À Hévié.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navigation</h5>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="evenements.html">Événements</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Suivez-nous</h5>
+        <ul>
+          <li><a href="https://www.tiktok.com/@cabanedessaveurs?_r=1&_t=ZS-9BlQigisvUT" target="_blank">TikTok</a></li>
+          <li><a href="https://www.instagram.com/cabanedessaveursbj?lqvp=a2U4d3ZzZGhwdmt4" target="_blank">Instagram</a></li>
+          <li><a href="https://wa.me/2200193501864?text=Bonjour%2C%20je%20souhaite%20commander..." target="_blank">WhatsApp</a></li>
+          <li><a href="https://www.google.com/maps/place/Bar+Restaurant+La+Cabane+des+Saveurs+H%C3%AAvi%C3%A9/@6.4178438,2.2358507,17z" target="_blank">Google Maps</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 La Cabane des Saveurs. Tous droits réservés.</span>
+      <span>Fait avec ❤ à Hévié</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Dish modal (shared) -->
+<div class="modal" id="dishModal">
+  <div class="modal-backdrop"></div>
+  <div class="modal-card">
+    <button class="modal-close" aria-label="Fermer">×</button>
+    <img id="modalImg" src="" alt="">
+    <div class="modal-body">
+      <span class="tag" id="modalTag"></span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalShort" style="font-style:italic"></p>
+      <p id="modalDesc"></p>
+      <ul id="modalIngredients"></ul>
+      <p style="margin-top:14px;font-size:0.8rem;color:var(--muted)">Allergènes : <span id="modalAllergens"></span></p>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
